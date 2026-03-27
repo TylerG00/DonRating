@@ -723,7 +723,11 @@ export default function App() {
               <div className="ta-info-item">
                 <div className="ta-info-label">Your Vote</div>
                 <div className="ta-info-val">
-                  {userVote ? userVote : user ? "—" : "Sign in"}
+                  {userVote ? userVote : user ? "—" : (
+                    <button className="ta-btn-sm" onClick={() => setShowAuthModal(true)}>
+                      Sign in to vote
+                    </button>
+                )}
                 </div>
               </div>
               <div className="ta-info-item">
