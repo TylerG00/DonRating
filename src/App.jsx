@@ -805,13 +805,6 @@ export default function App() {
                     </svg>
                     Continue with Google
                   </button>
-                  <button
-                    className="ta-sso-btn"
-                    onClick={() => handleSignIn(appleProvider)}
-                  >
-                    <span className="ta-sso-icon"></span>
-                    Continue with Apple
-                  </button>
                 </>
               )}
 
