@@ -15,7 +15,7 @@ import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
   apiKey:            "AIzaSyCmCnBV1PDhCoBC8qPUHkel9mydTmAnYGA",
-  authDomain:        "trump-approval-rating.firebaseapp.com",
+  authDomain:        "donrating.com",
   projectId:         "trump-approval-rating",
   storageBucket:     "trump-approval-rating.firebasestorage.app",
   messagingSenderId: "739951084918",
