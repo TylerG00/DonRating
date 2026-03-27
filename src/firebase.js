@@ -14,13 +14,13 @@ import { getAuth, GoogleAuthProvider, OAuthProvider } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey:            "AIzaSyCmCnBV1PDhCoBC8qPUHkel9mydTmAnYGA",
-  authDomain:        "donrating.com",
-  projectId:         "trump-approval-rating",
-  storageBucket:     "trump-approval-rating.firebasestorage.app",
-  messagingSenderId: "739951084918",
-  appId:             "1:739951084918:web:ed269b75447f60c4b06657",
-  measurementId:     "G-4Q7EJ47PYJ",
+  apiKey:            "AIzaSyDKtb9QH4PbHgRCm-IPo7yhoiZW2zqzSe0",
+  authDomain:        "don-rating.firebaseapp.com",
+  projectId:         "don-rating",
+  storageBucket:     "don-rating.firebasestorage.app",
+  messagingSenderId: "1077561739357",
+  appId:             "1:1077561739357:web:3bf43ebda8e3644e40a5b4",
+  measurementId:     "G-G78GJXFV6N",
 };
 
 // ── Initialize Firebase ──
